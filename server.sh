@@ -42,4 +42,4 @@ app.get('/test', async (req, res) => {
 app.listen(80, () => console.log('Server running on port 80'));
 EOF
 
-sudo node app.js
+sudo nohup node app.js &
